@@ -1,0 +1,163 @@
+/**
+ * @name Rias Gremory Crimson Theme
+ * @author ChatGPT
+ * @description BetterDiscord theme inspired by Rias Gremory in dark crimson colors
+ */
+
+@import url("https://clearvision.github.io/ClearVision-v7/main.css");
+
+:root {
+
+  /* ===== BACKGROUND ===== */
+
+  --background-image: url("https://github.com/notleqm/Roxy-betterds-theme/blob/main/rias%20gremory.png?raw=true");
+
+  --background-position: center;
+  --background-size: cover;
+  --background-repeat: no-repeat;
+
+  --background-shading: 45% !important;
+  --background-overlay: rgba(15, 0, 0, 0.55) !important;
+
+  /* ===== MAIN COLORS ===== */
+
+  --main-color: #ff003c;
+  --hover-color: #ff335f;
+  --success-color: #ff1744;
+  --danger-color: #ff0033;
+
+  /* ===== TEXT ===== */
+
+  --text-normal: #ffd6de;
+  --text-muted: #ff8aa5;
+  --channels-default: #ff4d73;
+
+  /* ===== STATUS COLORS ===== */
+
+  --online-color: #ff1744;
+  --idle-color: #ff6b81;
+  --dnd-color: #99001f;
+  --streaming-color: #d633ff;
+}
+
+/* =========================
+   🌑 MAIN BACKGROUND
+========================= */
+
+#app-mount,
+.app-3xd6d0,
+.bg-1QIAus {
+  background: transparent !important;
+}
+
+/* =========================
+   ✨ GLOBAL TEXT
+========================= */
+
+span,
+div,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+textarea,
+input,
+button,
+a {
+  color: var(--text-normal) !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95) !important;
+}
+
+/* =========================
+   ❤️ CHANNELS + SIDEBAR
+========================= */
+
+.containerDefault-YUSmu3:hover,
+.modeSelected-3DmyhH,
+.interactive-1vLZ_I:hover {
+  background: rgba(255, 0, 60, 0.18) !important;
+  border-radius: 10px;
+  transition: 0.25s ease;
+}
+
+/* =========================
+   💬 CHAT AREA
+========================= */
+
+.message-2CShn3:hover {
+  background: rgba(255, 0, 60, 0.08) !important;
+  transition: 0.2s ease;
+}
+
+/* =========================
+   🔥 BUTTONS
+========================= */
+
+button {
+  background: rgba(255, 0, 60, 0.15) !important;
+  border: 1px solid rgba(255, 80, 110, 0.35) !important;
+  border-radius: 12px !important;
+}
+
+button:hover {
+  background: rgba(255, 0, 60, 0.3) !important;
+}
+
+/* =========================
+   🟢 STATUS COLORS
+========================= */
+
+rect[fill="#23a55a"],
+rect[fill="#3ba55c"] {
+  fill: var(--online-color) !important;
+}
+
+rect[fill="#f0b232"] {
+  fill: var(--idle-color) !important;
+}
+
+rect[fill="#f23f43"] {
+  fill: var(--dnd-color) !important;
+}
+
+rect[fill="#593695"] {
+  fill: var(--streaming-color) !important;
+}
+
+/* =========================
+   🌹 SCROLLBAR
+========================= */
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 0, 60, 0.5) !important;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 0, 60, 0.8) !important;
+}
+
+/* =========================
+   ✨ USER PANEL
+========================= */
+
+.panels-3wFtMD {
+  background: rgba(20, 0, 0, 0.65) !important;
+  backdrop-filter: blur(8px);
+}
+
+/* =========================
+   ❤️ TRANSPARENCY EFFECTS
+========================= */
+
+.sidebar-1tnWFu,
+.chat-2ZfjoI,
+.container-1NXEtd,
+.members-3WRCEx,
+.content-1SgpWY {
+  background: rgba(0, 0, 0, 0.35) !important;
+  backdrop-filter: blur(6px);
+}
